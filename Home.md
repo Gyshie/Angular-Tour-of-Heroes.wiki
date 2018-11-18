@@ -1,6 +1,7 @@
 **### Welcome to the Angular-Tour-of-Heroes wiki!**
 
-**## ### AngularTourOfHeroes**
+**## ### AngularTourOfHeroes** 
+
 This project was generated with Angular CLI version 6.2.1.
 
 # Development server
